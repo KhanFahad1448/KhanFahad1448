@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 # 💫 About Me:
-Building responsive and interactive frontend projects using HTML, CSS, JavaScript, and React, focusing on clean UI, reusable components, and better user experience.<br>Frontend projects, React applications, UI/UX-focused web apps, and open-source projects related to modern JavaScript and frontend development.<br>Frontend projects, React applications, UI/UX-focused web apps, and open-source projects related to modern JavaScript and frontend development.<br>Advanced React concepts, async JavaScript, API integration, and improving my understanding of frontend system design.<br>HTML, CSS, JavaScript, DOM manipulation, async/await, fetch API, React basics, and frontend best practices.<br>I enjoy breaking down complex JavaScript concepts into simple explanations and love turning ideas into interactive web experiences 🚀<br>
+Building responsive and interactive frontend projects using HTML, CSS, JavaScript, and React, focusing on clean UI, reusable components, and better user experience.<br>Frontend projects, React applications, UI/UX-focused web apps, and open-source projects related to modern JavaScript and frontend development<br>Advanced React concepts, async JavaScript, API integration, and improving my understanding of frontend system design.<br>HTML, CSS, JavaScript, DOM manipulation, async/await, fetch API, React basics, and frontend best practices.<br>I enjoy breaking down complex JavaScript concepts into simple explanations and love turning ideas into interactive web experiences 🚀<br>
 
 
 ## 🌐 Socials:
